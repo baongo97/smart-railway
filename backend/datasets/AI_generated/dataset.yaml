@@ -1,0 +1,44 @@
+# Railway Crossing Video Dataset (RCVD) - YOLO Format Configuration
+# This configuration file defines the dataset structure for YOLOv11 training
+
+# Dataset paths (relative to this file)
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 6
+
+# Class names (must match the class indices used in label files)
+names:
+  0: person
+  1: car
+  2: train
+  3: barrier
+  4: signal
+  5: crossing
+
+# Dataset information
+dataset_info:
+  name: "Railway Crossing Video Dataset"
+  description: "Railway crossing surveillance dataset for object detection training"
+  version: "1.0"
+  created: "2025-10-10"
+
+# Class descriptions for reference
+class_descriptions:
+  person: "Pedestrians and people in railway crossing area"
+  car: "Vehicles including cars, trucks, buses, motorcycles"
+  train: "Trains, locomotives, and rail vehicles"
+  barrier: "Railway crossing barriers and gates"
+  signal: "Traffic signals and railway signals"
+  crossing: "Railway crossing areas and infrastructure"
+
+# Training statistics (will be updated after conversion)
+stats:
+  total_images: 0
+  train_images: 0
+  val_images: 0
+  test_images: 0
+  converted_annotations: 0
+  skipped_annotations: 0

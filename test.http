@@ -1,0 +1,8 @@
+  curl -X POST "http://localhost:8000/api/process-video" \
+    -H "Content-Type: application/json" \
+    -d '{
+      "source": "/home/ngbao/Projects/railway-surveillance/backend/videos/test1_converted.mp4",
+      "fps_target": 10.0,
+      "confidence_threshold": 0.3,
+      "duration_limit": 60
+    }'

@@ -1,0 +1,88 @@
+{
+  "simulation_settings": {
+    "default_duration": 300,
+    "frame_rate": 15,
+    "image_width": 640,
+    "image_height": 480
+  },
+  "scenarios": {
+    "normal_crossing": {
+      "description": "Normal railway crossing operation",
+      "barrier_down_duration": [20, 60],
+      "violation_probability": 0.0,
+      "object_spawn_rate": 0.1
+    },
+    "violation_scenario": {
+      "description": "Railway crossing with safety violations",
+      "barrier_down_duration": [30, 90],
+      "violation_probability": 0.3,
+      "object_spawn_rate": 0.15
+    },
+    "heavy_traffic": {
+      "description": "Heavy traffic scenario",
+      "barrier_down_duration": [45, 120],
+      "violation_probability": 0.1,
+      "object_spawn_rate": 0.25
+    }
+  },
+  "object_types": {
+    "person": {
+      "class_id": 0,
+      "class_name": "person",
+      "size_range": [20, 40],
+      "speed_range": [1.0, 3.0]
+    },
+    "car": {
+      "class_id": 2,
+      "class_name": "car",
+      "size_range": [80, 120],
+      "speed_range": [5.0, 15.0]
+    },
+    "truck": {
+      "class_id": 7,
+      "class_name": "truck",
+      "size_range": [100, 160],
+      "speed_range": [3.0, 10.0]
+    },
+    "bicycle": {
+      "class_id": 1,
+      "class_name": "bicycle",
+      "size_range": [30, 50],
+      "speed_range": [3.0, 8.0]
+    },
+    "train": {
+      "class_id": 6,
+      "class_name": "train",
+      "size_range": [200, 400],
+      "speed_range": [10.0, 25.0]
+    }
+  },
+  "safety_zones": {
+    "danger_zone": {
+      "x": 200,
+      "y": 180,
+      "width": 240,
+      "height": 120
+    },
+    "approach_zone": {
+      "x": 150,
+      "y": 150,
+      "width": 340,
+      "height": 180
+    }
+  },
+  "barrier_positions": {
+    "up_position": {
+      "x": 300,
+      "y": 100,
+      "width": 80,
+      "height": 10
+    },
+    "down_position": {
+      "x": 300,
+      "y": 180,
+      "width": 80,
+      "height": 10
+    }
+  }
+}
